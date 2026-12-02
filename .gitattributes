@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.uasset filter=lfs diff=lfs merge=lfs -text
+*.umap filter=lfs diff=lfs merge=lfs -text
+*.onnx binary
+*.glb binary
+*.fbx binary
+*.png binary
+*.wav binary
+# Brains travel byte for byte: the sidecar records the sha256 of the .onnx AND of the training card (UNITE R10/R14),
+# so no line-ending conversion may ever touch anything under data/models.
+data/models/** -text

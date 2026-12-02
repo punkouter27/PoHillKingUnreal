@@ -1,0 +1,28 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "",
+	"Description": "PoHillKing in Unreal: eight Unitree R1s fight for a mountain summit on one portable UNITE brain (MuJoCo 4.1.0 via URLab, ONNX via NNE)",
+	"Modules": [
+		{
+			"Name": "PoHillKingUnreal",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "PoHillKingUnrealEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{ "Name": "PythonScriptPlugin", "Enabled": true },
+		{ "Name": "EditorScriptingUtilities", "Enabled": true },
+		{ "Name": "UnrealRoboticsLab", "Enabled": true },
+		{ "Name": "NNERuntimeORT", "Enabled": true },
+		{ "Name": "NNERuntimeBasicCpu", "Enabled": true },
+		{ "Name": "IKRig", "Enabled": true },
+		{ "Name": "Water", "Enabled": true },
+		{ "Name": "Metasound", "Enabled": true }
+	]
+}

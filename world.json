@@ -1,0 +1,34 @@
+{
+  "_comment": "The PoHillKingUnreal world: the flat concrete summit, a piece of real Earth inside envelope world_limits (R37, SPEC §2.2). The contact block is what data/assets/summit.xml compiles to (R18); tests/test_world.py checks they agree. The slope skirt below the edge line is scenery: a robot on it is already out (PRD rule 6).",
+  "name": "pohillking_summit",
+  "creatures": ["unitree_r1_a5"],
+  "scene": "data/assets/summit.xml",
+  "floor_friction": 0.8,
+  "terrain_rough_max_m": 0.0,
+  "terrain_slope_max_deg": 0.0,
+  "action_latency_ms": 10.0,
+  "condim": 3,
+  "gravity": [0.0, 0.0, -9.81],
+  "control_dt": 0.02,
+  "contact": {
+    "floor": {
+      "friction": [0.8, 0.005, 0.0001],
+      "solref": [0.02, 1.0],
+      "solimp": [0.9, 0.95, 0.001, 0.5, 2.0],
+      "priority": 2,
+      "condim": 3
+    },
+    "creature_collision_class": {"priority": 1, "condim": 6, "note": "loses to the host's priority 2 on every creature-world contact"},
+    "cone": "pyramidal"
+  },
+  "summit": {
+    "platform_radius_m": 2.80,
+    "rim_radius_m": 2.50,
+    "edge_line_radius_m": 2.65,
+    "skirt_slope_deg": 27.0,
+    "seabed_z_m": -4.0,
+    "robots": 8,
+    "start_ring_radius_m": 1.4,
+    "source": "Unity PoHillKing Training/koth/rules.py PLATEAU_R 2.5; PRD B1 edge line = rim + 15 cm"
+  }
+}

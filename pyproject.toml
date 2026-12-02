@@ -1,0 +1,28 @@
+[project]
+name = "pohillkingunreal"
+version = "0.1.0"
+description = "PoHillKingUnreal: runtime tools, checks and tests (the Unreal project builds with UnrealBuildTool; brains are trained only in PoPunkouterSoftware UNITE)"
+requires-python = ">=3.12"
+
+[dependency-groups]
+# Day-to-day runs use `uv run --no-project --with ...` (README); the pins match UNITE v3.
+dev = ["pytest==9.2.0", "ruff==0.17.6", "mujoco==4.1.0", "numpy==2.5.5", "onnx==1.23.2", "onnxruntime==1.32.0"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["Plugins", "Saved", "Intermediate", "Binaries", "DerivedDataCache"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["B905"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["contract", "hill_scene"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tools"]
+markers = [
+    "unite: needs the local UNITE checkout (PoPunkouterSoftware/docs/unite); skipped when it is absent",
+]
