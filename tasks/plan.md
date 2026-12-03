@@ -72,12 +72,15 @@ break UNITE v3 parity).
 - `SK_unitree_r1_a5_Proxy` from UNITE `skin.glb`.
 - Grey-box platform.
 - `-HillTest` flag with a red TEST banner.
-- Keyboard command for one robot in TEST: WASD for vx/vy, QE for wz, clamped to the card ranges.
+- Pure sim, no human control (owner, 2026-12-02): a fixed, seeded command script drives the one robot in TEST:
+  stand 5 s, forward 0.5 m/s, turn left 0.3 rad/s, sideways 0.2 m/s, back 0.2 m/s, stand. Every command is
+  clamped to the card ranges.
 - Brain: the best current dev brain (an `r1_stand` chunk, or the first `r1_walk` dev chunk once B1 has one), fetched
   unchanged by `Scripts/fetch_brain.ps1` and listed in `agents/registry.json`.
 
 **Acceptance:**
-- In `L_Summit -HillTest`, one R1 stands for 20 s and follows WASD.
+- In `L_Summit -HillTest`, one R1 stands for 20 s, then follows the command script without falling; the measured
+  velocity tracks each command within the card's 0.25 m/s error limit.
 - `/diag` shows the brain name, tier, `policy_sha256[:12]` and the policy step time.
 - A brain with one byte changed is refused, with "brain incompatible" on screen.
 

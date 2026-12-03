@@ -23,7 +23,7 @@ screenshot, or `file:line`.
 - [ ] HillSim (1 robot, fixed 5/20 ms, R15 write-back) + proxy parity test
 - [ ] `SK_unitree_r1_a5_Proxy` from UNITE `skin.glb`
 - [x] `tools/fetch_brain.py` (fetch + `--check` guard; refuses v1/4.0.0 brains), `agents/registry.json` with `r1_walk_v1_it3300` (UNITE r1_walk_v1 at 3300 iters, 9/10 corners, push fails → not portable → TEST only; replaced `r1_walk_hill_dev1`, 2026-12-02)
-- [ ] TEST banner, WASD/QE command, `/diag` minimum
+- [ ] TEST banner, scripted command sequence (pure sim, no human control — owner 2026-12-02), `/diag` minimum
 - [ ] Zero-alloc tick test
 - [ ] Verify: `verify_all.ps1 -Unreal`, screenshot
 
