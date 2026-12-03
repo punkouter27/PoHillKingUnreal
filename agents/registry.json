@@ -3,8 +3,8 @@
   "app": "PoHillKingUnreal",
   "policies": [
     {
-      "name": "r1_walk_hill_dev1",
-      "path": "data/models/r1_walk_hill_dev1/r1_walk_hill_dev1.onnx",
+      "name": "r1_walk_v1_it3300",
+      "path": "data/models/r1_walk_v1_it3300/r1_walk_v1_it3300.onnx",
       "app": "UNITE",
       "creature": "unitree_r1_a5",
       "skill": "walk",
@@ -13,11 +13,11 @@
       "n_obs": 131,
       "n_action": 28,
       "interface_sha256_16": "7473551f7baef194",
-      "policy_sha256": "271c6c6b915bcf235200a1077e0a94379af7b8ac051c12042db9916902a7b7fc",
+      "policy_sha256": "19df0fa0aa709c057088cf1428842f40dcd993d4270f4e3d41381833a401aeb4",
       "status": "dev",
       "portable": false,
       "robot_ready": false,
-      "source": "C:\\Users\\punko\\Downloads\\_CODEMATT\\PoPunkouterSoftware\\docs\\unite\\runs\\r1_walk_hill_dev1\\policy.onnx",
+      "source": "C:\\Users\\punko\\Downloads\\_CODEMATT\\PoPunkouterSoftware\\docs\\unite\\behaviour_runs\\r1_walk_v1\\policy.onnx",
       "note": "fetched unchanged by tools/fetch_brain.py; not portable: TEST mode only (-HillTest), never rated"
     }
   ]
