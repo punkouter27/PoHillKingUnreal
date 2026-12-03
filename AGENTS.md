@@ -7,6 +7,15 @@ above a rising sea. Physics is MuJoCo 4.1.0 through URLab. Every robot runs the 
 Runtime CPU), and a game-side coach only chooses its velocity command. Product: `docs/PRD.md`. Blueprint:
 `docs/SPEC.md`. Work: `tasks/plan.md`, `tasks/todo.md`. The Unity PoHillKing original is kept only as a frozen snapshot in `reference/PoHillKing/` (read, never built or imported; see its README).
 
+## All training starts and ends in PoPunkouterSoftware (owner rule 2026-12-03)
+- Every training run, for every creature and app, starts and ends in PoPunkouterSoftware. Start it from the site's
+  training wizard (`/global/training`, Step 3) or from PoPunkouterSoftware's own tools, which register the run with the
+  site. A run the site does not list does not count.
+- The PoPunkouterSoftware site is the owner's one place to review every model and trained behaviour: training status
+  (Step 4), finished behaviours and their evaluation (Step 5), export (Step 6).
+- This repo never trains. It only receives finished brains (the brain store, or Step 6 export) and loads them; it
+  never retrains, edits or promotes one. Need a new or better behaviour? Train it in PoPunkouterSoftware.
+
 ## House rules
 
 - **master only.** Do not commit, push, start training longer than 15 minutes, or use cloud resources without an
