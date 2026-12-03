@@ -177,6 +177,7 @@ class Interface:
     action_clip: tuple[float, float]
     morphology_id: int
     onehot_size: int
+    morphology_desc: list  # 8 continuous physical descriptors (UNITE v3 morphology_desc slot)
     timestep: float
     decimation: int
     control_dt: float
@@ -240,6 +241,7 @@ def interface(creature: str = CREATURE, c: dict | None = None) -> Interface:
         action_clip=(float(c["action"]["clip"][0]), float(c["action"]["clip"][1])),
         morphology_id=int(c["roles"]["morphology_id"]),
         onehot_size=int(c["roles"]["morphology_onehot_size"]),
+        morphology_desc=[float(v) for v in c["roles"]["morphology_desc"]],
         timestep=float(ph["timestep"]),
         decimation=int(ph["decimation"]),
         control_dt=float(ph["control_dt"]),
@@ -328,6 +330,7 @@ def render_header(iface: Interface, entry: dict) -> str:
         f"\tinline constexpr int NRoles = {iface.n_roles};",
         f"\tinline constexpr int MorphologyId = {iface.morphology_id};",
         f"\tinline constexpr int OnehotSize = {iface.onehot_size};",
+        f"\tinline constexpr float MorphologyDesc[{len(iface.morphology_desc)}] = {farr(iface.morphology_desc)};",
         f"\tinline constexpr float ActionClipLo = {f(iface.action_clip[0])}f;",
         f"\tinline constexpr float ActionClipHi = {f(iface.action_clip[1])}f;",
         "",

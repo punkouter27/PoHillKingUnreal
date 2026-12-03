@@ -1,24 +1,5 @@
 {
   "_comment": "Every .onnx in this repo (UNITE R22, R23). The Unreal loader treats a brain as OWN only if its policy_sha256 is listed here with app PoHillKingUnreal; UNITE-trained brains are foreign (app UNITE) and load only if portable, or in -HillTest mode (PRD rule 3).",
   "app": "PoHillKingUnreal",
-  "policies": [
-    {
-      "name": "r1_walk_v1_it3300",
-      "path": "data/models/r1_walk_v1_it3300/r1_walk_v1_it3300.onnx",
-      "app": "UNITE",
-      "creature": "unitree_r1_a5",
-      "skill": "walk",
-      "tier": "release",
-      "contract_version": 3,
-      "n_obs": 131,
-      "n_action": 28,
-      "interface_sha256_16": "7473551f7baef194",
-      "policy_sha256": "19df0fa0aa709c057088cf1428842f40dcd993d4270f4e3d41381833a401aeb4",
-      "status": "dev",
-      "portable": false,
-      "robot_ready": false,
-      "source": "C:\\Users\\punko\\Downloads\\_CODEMATT\\PoPunkouterSoftware\\docs\\unite\\behaviour_runs\\r1_walk_v1\\policy.onnx",
-      "note": "fetched unchanged by tools/fetch_brain.py; not portable: TEST mode only (-HillTest), never rated"
-    }
-  ]
+  "policies": []
 }

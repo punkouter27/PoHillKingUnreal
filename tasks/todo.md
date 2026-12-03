@@ -22,7 +22,7 @@ screenshot, or `file:line`.
 - [x] HillPolicy (NNE CPU, R14 hashes, R41 portable, R46 major, release/TEST gate) + `Hill.Policy.Gate` PASS, `Hill.Sha256.Vectors` PASS — [ ] live NNE load of the dev brain (needs HillSim)
 - [ ] HillSim (1 robot, fixed 5/20 ms, R15 write-back) + proxy parity test
 - [ ] `SK_unitree_r1_a5_Proxy` from UNITE `skin.glb`
-- [x] `tools/fetch_brain.py` (fetch + `--check` guard; refuses v1/4.0.0 brains), `agents/registry.json` with `r1_walk_v1_it3300` (UNITE r1_walk_v1 at 3300 iters, 9/10 corners, push fails → not portable → TEST only; replaced `r1_walk_hill_dev1`, 2026-12-02)
+- [x] `tools/fetch_brain.py` (fetch + `--check` guard; refuses v1/4.0.0 brains), `agents/registry.json` — **empty**: on 2026-12-02 GitHub's UNITE v3 changed the R1 interface to `baa53c0e` (morphology_desc replaces the one-hot, owner chose GitHub's contract), so `r1_walk_v1_it3300` (interface `7473551f`) is refused and was removed; it stays as evidence in PoPunkouterSoftware `behaviour_runs/r1_walk_v1`
 - [ ] TEST banner, scripted command sequence (pure sim, no human control — owner 2026-12-02), `/diag` minimum
 - [ ] Zero-alloc tick test
 - [ ] Verify: `verify_all.ps1 -Unreal`, screenshot
@@ -70,7 +70,9 @@ screenshot, or `file:line`.
 - [x] Add job `r1_walk` to `unite_pipelines.json` (consumers PoHillKingUnreal, PoBoxUnreal)
 - [x] 10-minute dev chunk → `runs/r1_walk_hill_dev1` (160 iters, 15.7M steps; 0 falls/min nominal/friction/payload/motor/noise, 0.3 rough, 48 slope; vel err ~0.42; `verify_policy --check --write --require-card` exit 0, portable False)
 - [x] Owner OK for the long run → pipeline until portable or plateau: `r1_walk_v1` hit the 3300-iter cap at 9/10 corners (push 1.8 falls/min > 1.0, 0.6 joint-limit hits/min > 0); owner chose: use it as the TEST brain
+- [ ] **Retrain r1_walk under interface `baa53c0e`** (needs owner OK; ~3 h on the RTX 2060), then fetch it here
 - [ ] Push-focused training until portable (needs owner OK)
+- [ ] Owner decision pending: one end-to-end hill brain (sees opponents and the edge) — needs a new UNITE interface; PRD/SPEC amendment to draft
 - [ ] `verify_policy.py … --check --write --require-card` on every .onnx; `--require-portable`
 - [ ] Publish (R44) + run report (R45)
 

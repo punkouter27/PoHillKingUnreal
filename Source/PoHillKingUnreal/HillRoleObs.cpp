@@ -41,6 +41,8 @@ void Build(const double JointPos[NRoles], const double JointVel[NRoles], const d
 		Out[GaitPhaseStart + 1] = (float)std::cos(2.0 * PI * GaitPhase);
 	}
 	for (int32 i = 0; i < NRoles; ++i) Out[RoleMaskStart + i] = Mask[i];
-	if (MorphologyId >= 0 && MorphologyId < OnehotSize) Out[MorphologyOnehotStart + MorphologyId] = 1.f;
+	// UNITE v3 morphology_desc: the contract's 8 continuous physical descriptors (role_obs.py), not a one-hot
+	static_assert(UE_ARRAY_COUNT(MorphologyDesc) == MorphologyDescSize, "morphology_desc size differs from its slot");
+	for (int32 k = 0; k < MorphologyDescSize; ++k) Out[MorphologyDescStart + k] = MorphologyDesc[k] * MorphologyDescScale;
 }
 }
