@@ -70,9 +70,9 @@ screenshot, or `file:line`.
 - [x] Add job `r1_walk` to `unite_pipelines.json` (consumers PoHillKingUnreal, PoBoxUnreal)
 - [x] 10-minute dev chunk → `runs/r1_walk_hill_dev1` (160 iters, 15.7M steps; 0 falls/min nominal/friction/payload/motor/noise, 0.3 rough, 48 slope; vel err ~0.42; `verify_policy --check --write --require-card` exit 0, portable False)
 - [x] Owner OK for the long run → pipeline until portable or plateau: `r1_walk_v1` hit the 3300-iter cap at 9/10 corners (push 1.8 falls/min > 1.0, 0.6 joint-limit hits/min > 0); owner chose: use it as the TEST brain
-- [ ] **Retrain r1_walk under interface `baa53c0e`** (needs owner OK; ~3 h on the RTX 2060), then fetch it here
+- [ ] **Retrain r1_walk under interface `baa53c0e`**: running as `r1_walk_v2` (owner "fix all", 2026-12-02; fine-tuned from `runs/r1_walk_v1`), then fetch it here
 - [ ] Push-focused training until portable (needs owner OK)
-- [ ] Owner decision pending: one end-to-end hill brain (sees opponents and the edge) — needs a new UNITE interface; PRD/SPEC amendment to draft
+- [ ] Owner approval pending: one end-to-end hill brain — drafted in [`docs/AMENDMENT-01-hill-brain.md`](../docs/AMENDMENT-01-hill-brain.md) (4 questions in §6)
 - [ ] `verify_policy.py … --check --write --require-card` on every .onnx; `--require-portable`
 - [ ] Publish (R44) + run report (R45)
 
