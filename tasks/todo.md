@@ -29,7 +29,7 @@ screenshot, or `file:line`.
 
 ## S2 — FFA playable
 - [ ] 8 prefixed R1s, start ring, seeded reset
-- [ ] HillRules (state machines, port of `rules.py`) + table tests
+- [ ] HillRules (state machines, port of `reference/PoHillKing/training/koth/rules.py`) + table tests
 - [ ] HillCoach + tests
 - [ ] Knock-out: tumble 2 s then park; fallen = limp obstacle
 - [ ] Visual sea timer, results screen, speed 0.5/1/2/4×
@@ -46,7 +46,7 @@ screenshot, or `file:line`.
 
 ## S4 — arena art + liveries
 - [ ] `Scripts/blender/build_arena.py` (headless Blender 5.2)
-- [ ] Bring over or upscale Unity Mountain textures; `import_art.py`, `build_materials.py`
+- [ ] Bring over or upscale Unity Mountain textures (`reference/PoHillKing/art/mountain/`); `import_art.py`, `build_materials.py`
 - [ ] Lumen, sky atmosphere, clouds, fog, Water sea, Nanite rocks, banners
 - [ ] 8 liveries + numbers + colour-safe patterns; ΔE test
 - [ ] `fingerprint.py --check` unchanged; Unity vs Unreal screenshots

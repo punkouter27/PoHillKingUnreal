@@ -1,6 +1,6 @@
 # PoHillKingUnreal — Product Requirements
 
-Status: **approved by the owner** · 2026-12-02 · supersedes nothing (the Unity PoHillKing stays as it is)
+Status: **approved by the owner** · 2026-12-02 · supersedes the Unity PoHillKing (kept as a frozen snapshot in `reference/PoHillKing/`)
 
 ---
 

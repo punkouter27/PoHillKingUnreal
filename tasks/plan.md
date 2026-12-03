@@ -121,7 +121,7 @@ break UNITE v3 parity).
 - Per-robot falls/min with the coach is reported against a fixed command, for the risk in SPEC §6.
 
 **Test assertions:**
-- `Hill.Rules.*`, a table ported from Unity `rules.py`:
+- `Hill.Rules.*`, a table ported from Unity `reference/PoHillKing/training/koth/rules.py`:
   - one left plus 1.5 s confirm → winner;
   - one left who also leaves within 1.5 s → draw;
   - none left → draw;
@@ -183,7 +183,7 @@ break UNITE v3 parity).
 
 **Build:**
 - `Scripts/blender/build_arena.py` (`blender -b -P`): platform with bevelled rim and edge-line UVs, mountain mesh
-  using Unity textures as displacement and albedo sources, boulders, ruins, banner poles, backdrop.
+  using Unity textures (`reference/PoHillKing/art/mountain/`) as displacement and albedo sources, boulders, ruins, banner poles, backdrop.
 - `Scripts/import_art.py` imports into UE.
 - Nanite rocks, Lumen, sky atmosphere, volumetric clouds, height fog, Water-plugin sea rising on the S2 timer.
 - 8 livery material instances (Okabe–Ito palette plus 1) with number decals.

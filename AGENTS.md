@@ -5,7 +5,7 @@ For UNITE model and brain work, follow the shared guidance in `../PoPunkouterSof
 PoHillKing rebuilt in Unreal Engine 5.8. Eight numbered Unitree R1 A5s (R1-01 … R1-08) fight for a mountain summit
 above a rising sea. Physics is MuJoCo 4.1.0 through URLab. Every robot runs the same portable UNITE brain (NNE, ONNX
 Runtime CPU), and a game-side coach only chooses its velocity command. Product: `docs/PRD.md`. Blueprint:
-`docs/SPEC.md`. Work: `tasks/plan.md`, `tasks/todo.md`. The Unity PoHillKing repo is never changed from here.
+`docs/SPEC.md`. Work: `tasks/plan.md`, `tasks/todo.md`. The Unity PoHillKing original is kept only as a frozen snapshot in `reference/PoHillKing/` (read, never built or imported; see its README).
 
 ## House rules
 

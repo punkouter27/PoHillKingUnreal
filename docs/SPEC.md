@@ -19,7 +19,7 @@ This is the blueprint. No app code, build or training run happens until the owne
 | T5 | **Repos share no code** (memory rule). UNITE is *read* at `../PoPunkouterSoftware/docs/unite` and its tools are *shelled out to*. Nothing is imported or copied as a dependency. PoBoxUnreal is a *precedent*. Its patterns are re-implemented here with the `Hill` prefix, not linked | `no-shared-code-between-repos`; PoBoxUnreal AGENTS.md "Repos share no code" |
 | T6 | **All training happens in PoPunkouterSoftware** with `docs/unite/tools/unite_train.py`, driven by `scripts/global/unite_pipeline.py`. This repo holds no trainer | memory `training-originates-from-popunkoutersoftware`; the pipeline docstring |
 | T7 | **Python helper tools** run through `uv run --no-project --python 3.12 --with mujoco==4.1.0 --with numpy==2.5.5` | same pins as UNITE |
-| T8 | **Headless Blender 5.2** builds the arena meshes (`Scripts/blender/*.py`, `blender -b -P`). Unity textures are reused where they are good enough, and FBX/GLB re-exported | Blender 5.2 installed; Unity `Assets/_Project/Environments/Maps/Mountain/` has `mountain.fbx` + albedo/normal/mask sets |
+| T8 | **Headless Blender 5.2** builds the arena meshes (`Scripts/blender/*.py`, `blender -b -P`). Unity textures are reused where they are good enough, and FBX/GLB re-exported | Blender 5.2 installed; Unity `reference/PoHillKing/art/mountain/` has `mountain.fbx` + albedo/normal/mask sets |
 | T9 | **The robot's look** is the UNITE R1's own `skin.glb` (one bone per body), imported as `SK_unitree_r1_a5_Proxy` and driven by MuJoCo body transforms (R29). Liveries are material instances on it. A Mannequin display retarget is **not** needed for R1-only v1; the IK Retargeter path is set up later for human characters | RULES.md R29 and the `skin.glb` note ("Unreal display meshes may still retarget a Mannequin mesh for looks; `skin.glb` is the model's own skin") |
 | T10 | **Audio** is recreated, not ported. The Unity app synthesises its sound (`ImpactSynth.cs`, `SoundPool.cs`, `CrowdRing.cs`) and ships no audio files. v1 uses **MetaSounds** for procedural servo, impact and splash sound, layered with a small set of CC0 one-shot recordings (sources and licences listed in `Content/Audio/LICENSES.md`). Announcer lines are pre-rendered offline with **Windows SAPI** text-to-speech into WAV at build time (`Scripts/build_announcer.ps1`) | no audio files under `PoHillKing/Assets` (checked 2026-12-02) |
 | T11 | Saved data (Elo ladder, tournament history, settings) is JSON under `Saved/PoHillKing/`, written atomically (temp file + rename) | PRD rule 14 |
@@ -48,7 +48,7 @@ unite_pipeline.py run r1_walk                      contracts.lock.json  ◄─ t
 | `HillPolicy` | loads an .onnx via NNE CPU; verifies sidecar + lock hashes (R14); OWN vs foreign (`agents/registry.json`) and `portable` (R41); release vs TEST gate (PRD rule 3); one inference for all 8 robots per tick (batch 8) or 8 preallocated calls | engine (NNE) |
 | `HillSim` | owns the URLab MuJoCo model of the summit + 8 prefixed R1s; fixed 5 ms physics, 20 ms control; applies `clip(default + a·scale, lo, hi)` as PD targets; writes the R15 scene fingerprint back; parks out robots | engine (URLab) |
 | `HillCoach` | per robot, every 1.0 s: chooses (vx, vy, wz) inside the loaded brain's card ranges (walk: vx [−0.4, 0.8], vy ±0.3, wz ±0.5); seek centre → pick target (nearest, or nearest-to-edge) → close in → edge retreat below 0.6 m from the edge line. Reads positions only; never writes physics (PRD rule 9) | pure |
-| `HillRules` | the round state machine (PRD §4.2/4.3): edge line, fall rule, 1.5 s confirm, sea timer 20–30 s, nearest-centre tie, knock-out order. Ported from Unity `Training/koth/rules.py` + `MatchDirector.cs` | pure |
+| `HillRules` | the round state machine (PRD §4.2/4.3): edge line, fall rule, 1.5 s confirm, sea timer 20–30 s, nearest-centre tie, knock-out order. Ported from Unity `reference/PoHillKing/training/koth/rules.py` + `reference/PoHillKing/unity/Scripts/Match/MatchDirector.cs` | pure |
 | `HillElo` | 1200 / K 32 / K÷(N−1), pairwise from placings, rate-once guard | pure |
 | `HillTournament` | single (7) / double (14/15) brackets, seeding 1v8 4v5 2v7 3v6, tie-break chain, history | pure |
 | `HillStore` | atomic JSON persistence, ladder reset | pure + file IO |
@@ -145,8 +145,8 @@ and the acceptance script.
 
 | From Unity | Decision |
 |---|---|
-| `Maps/Mountain/mountain.fbx` + `mountain_*`, `rock_detail_*`, `platform_*`, `boulder_*`, `backdrop_*`, `pole_*`, `banner_*`, `ruin_*` textures | **Bring over the textures** where 2K or better, otherwise upscale or replace with CC0 PBR sets. **Rebuild the meshes** in headless Blender (`Scripts/blender/build_arena.py`): a summit platform with a bevelled rim and painted edge line, a mountain with displacement from `mountain_*` maps, boulders, ruins, banner poles and a backdrop ring. Export as FBX, then import into the UE Python (`Scripts/import_art.py`). |
-| `Art/Raw/*.glb` (Kim, Trump, Grandpa, Matt), `brawler.glb` | **Not used in v1** (R1-only roster). Left in place for later UNITE adoption (PRD P2). |
+| `reference/PoHillKing/art/mountain/mountain.fbx` + `mountain_*`, `rock_detail_*`, `platform_*`, `boulder_*`, `backdrop_*`, `pole_*`, `banner_*`, `ruin_*` textures | **Bring over the textures** where 2K or better, otherwise upscale or replace with CC0 PBR sets. **Rebuild the meshes** in headless Blender (`Scripts/blender/build_arena.py`): a summit platform with a bevelled rim and painted edge line, a mountain with displacement from `mountain_*` maps, boulders, ruins, banner poles and a backdrop ring. Export as FBX, then import into the UE Python (`Scripts/import_art.py`). |
+| `reference/PoHillKing/art/characters/*.glb` (Kim, Trump, Grandpa, Matt, brawler) | **Not used in v1** (R1-only roster). Kept for later UNITE adoption (PRD P2). |
 | Unity ML-Agents brains (`RL_Models/`) | **Not used** (PRD out of scope; legacy interface). |
 | Procedural audio scripts | **Re-designed** as MetaSounds (T10). |
 | Unity UI layout | **Re-designed** in UMG to the fleet home-corner rule. |
@@ -160,7 +160,7 @@ and the acceptance script.
 - wind on the banners;
 - decals for the edge line and numbers.
 
-**Side-by-side screenshots** from the 4 Unity camera angles go in `SCREENSHOTS/gfx-<date>/` (engine render, never a
+**Side-by-side screenshots** from the 4 Unity camera angles (`reference/PoHillKing/unity/Scenes/Game.unity`, `unity/Editor/GameScene.cs`; Unity renders in `reference/PoHillKing/screenshots/`) go in `SCREENSHOTS/gfx-<date>/` (engine render, never a
 desktop grab).
 
 **Liveries.** 8 colours from a colour-blind-safe palette (Okabe–Ito plus 1 extra), each with large chest and back

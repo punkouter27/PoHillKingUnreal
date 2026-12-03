@@ -1,0 +1,627 @@
+{
+    "schema": "po-voice-manifest/1",
+    "game": "PoHillKing",
+    "generated": "2026-12-01T18:23:55Z",
+    "root": "Assets/_Project/Data/Resources/Voices",
+    "emotions": [
+        "angry",
+        "happy",
+        "hurt",
+        "insult",
+        "celebrate"
+    ],
+    "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "fallback": "procedural",
+    "characters": [
+        {
+            "id": "kim",
+            "name": "Kim",
+            "voice": {
+                "pitchHz": 235.0,
+                "formantScale": 1.149999976158142,
+                "breath": 0.30000001192092896,
+                "rasp": 0.10000000149011612,
+                "vibratoHz": 5.800000190734863,
+                "vibratoDepth": 0.02500000037252903,
+                "tempo": 1.100000023841858,
+                "timbre": "adult-female"
+            },
+            "clips": {
+                "angry": [
+                    {
+                        "level": 1,
+                        "file": "kim/SFX_kim_Angry_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "kim/SFX_kim_Angry_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "kim/SFX_kim_Angry_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "kim/SFX_kim_Angry_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "kim/SFX_kim_Angry_05.wav",
+                        "exists": false
+                    }
+                ],
+                "happy": [
+                    {
+                        "level": 1,
+                        "file": "kim/SFX_kim_Happy_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "kim/SFX_kim_Happy_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "kim/SFX_kim_Happy_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "kim/SFX_kim_Happy_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "kim/SFX_kim_Happy_05.wav",
+                        "exists": false
+                    }
+                ],
+                "hurt": [
+                    {
+                        "level": 1,
+                        "file": "kim/SFX_kim_Hurt_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "kim/SFX_kim_Hurt_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "kim/SFX_kim_Hurt_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "kim/SFX_kim_Hurt_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "kim/SFX_kim_Hurt_05.wav",
+                        "exists": false
+                    }
+                ],
+                "insult": [
+                    {
+                        "level": 1,
+                        "file": "kim/SFX_kim_Insult_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "kim/SFX_kim_Insult_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "kim/SFX_kim_Insult_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "kim/SFX_kim_Insult_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "kim/SFX_kim_Insult_05.wav",
+                        "exists": false
+                    }
+                ],
+                "celebrate": [
+                    {
+                        "level": 1,
+                        "file": "kim/SFX_kim_Celebrate_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "kim/SFX_kim_Celebrate_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "kim/SFX_kim_Celebrate_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "kim/SFX_kim_Celebrate_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "kim/SFX_kim_Celebrate_05.wav",
+                        "exists": false
+                    }
+                ]
+            }
+        },
+        {
+            "id": "trump",
+            "name": "Trump",
+            "voice": {
+                "pitchHz": 118.0,
+                "formantScale": 0.8999999761581421,
+                "breath": 0.20000000298023224,
+                "rasp": 0.44999998807907104,
+                "vibratoHz": 4.599999904632568,
+                "vibratoDepth": 0.014999999664723873,
+                "tempo": 0.8999999761581421,
+                "timbre": "adult-male-heavy"
+            },
+            "clips": {
+                "angry": [
+                    {
+                        "level": 1,
+                        "file": "trump/SFX_trump_Angry_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "trump/SFX_trump_Angry_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "trump/SFX_trump_Angry_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "trump/SFX_trump_Angry_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "trump/SFX_trump_Angry_05.wav",
+                        "exists": false
+                    }
+                ],
+                "happy": [
+                    {
+                        "level": 1,
+                        "file": "trump/SFX_trump_Happy_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "trump/SFX_trump_Happy_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "trump/SFX_trump_Happy_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "trump/SFX_trump_Happy_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "trump/SFX_trump_Happy_05.wav",
+                        "exists": false
+                    }
+                ],
+                "hurt": [
+                    {
+                        "level": 1,
+                        "file": "trump/SFX_trump_Hurt_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "trump/SFX_trump_Hurt_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "trump/SFX_trump_Hurt_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "trump/SFX_trump_Hurt_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "trump/SFX_trump_Hurt_05.wav",
+                        "exists": false
+                    }
+                ],
+                "insult": [
+                    {
+                        "level": 1,
+                        "file": "trump/SFX_trump_Insult_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "trump/SFX_trump_Insult_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "trump/SFX_trump_Insult_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "trump/SFX_trump_Insult_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "trump/SFX_trump_Insult_05.wav",
+                        "exists": false
+                    }
+                ],
+                "celebrate": [
+                    {
+                        "level": 1,
+                        "file": "trump/SFX_trump_Celebrate_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "trump/SFX_trump_Celebrate_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "trump/SFX_trump_Celebrate_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "trump/SFX_trump_Celebrate_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "trump/SFX_trump_Celebrate_05.wav",
+                        "exists": false
+                    }
+                ]
+            }
+        },
+        {
+            "id": "grandpa",
+            "name": "Grandpa",
+            "voice": {
+                "pitchHz": 148.0,
+                "formantScale": 0.9700000286102295,
+                "breath": 0.44999998807907104,
+                "rasp": 0.3499999940395355,
+                "vibratoHz": 6.5,
+                "vibratoDepth": 0.04500000178813934,
+                "tempo": 0.800000011920929,
+                "timbre": "elderly-male"
+            },
+            "clips": {
+                "angry": [
+                    {
+                        "level": 1,
+                        "file": "grandpa/SFX_grandpa_Angry_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "grandpa/SFX_grandpa_Angry_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "grandpa/SFX_grandpa_Angry_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "grandpa/SFX_grandpa_Angry_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "grandpa/SFX_grandpa_Angry_05.wav",
+                        "exists": false
+                    }
+                ],
+                "happy": [
+                    {
+                        "level": 1,
+                        "file": "grandpa/SFX_grandpa_Happy_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "grandpa/SFX_grandpa_Happy_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "grandpa/SFX_grandpa_Happy_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "grandpa/SFX_grandpa_Happy_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "grandpa/SFX_grandpa_Happy_05.wav",
+                        "exists": false
+                    }
+                ],
+                "hurt": [
+                    {
+                        "level": 1,
+                        "file": "grandpa/SFX_grandpa_Hurt_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "grandpa/SFX_grandpa_Hurt_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "grandpa/SFX_grandpa_Hurt_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "grandpa/SFX_grandpa_Hurt_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "grandpa/SFX_grandpa_Hurt_05.wav",
+                        "exists": false
+                    }
+                ],
+                "insult": [
+                    {
+                        "level": 1,
+                        "file": "grandpa/SFX_grandpa_Insult_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "grandpa/SFX_grandpa_Insult_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "grandpa/SFX_grandpa_Insult_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "grandpa/SFX_grandpa_Insult_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "grandpa/SFX_grandpa_Insult_05.wav",
+                        "exists": false
+                    }
+                ],
+                "celebrate": [
+                    {
+                        "level": 1,
+                        "file": "grandpa/SFX_grandpa_Celebrate_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "grandpa/SFX_grandpa_Celebrate_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "grandpa/SFX_grandpa_Celebrate_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "grandpa/SFX_grandpa_Celebrate_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "grandpa/SFX_grandpa_Celebrate_05.wav",
+                        "exists": false
+                    }
+                ]
+            }
+        },
+        {
+            "id": "matt",
+            "name": "Matt",
+            "voice": {
+                "pitchHz": 128.0,
+                "formantScale": 0.9300000071525574,
+                "breath": 0.25,
+                "rasp": 0.25,
+                "vibratoHz": 5.0,
+                "vibratoDepth": 0.019999999552965164,
+                "tempo": 0.949999988079071,
+                "timbre": "adult-male"
+            },
+            "clips": {
+                "angry": [
+                    {
+                        "level": 1,
+                        "file": "matt/SFX_matt_Angry_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "matt/SFX_matt_Angry_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "matt/SFX_matt_Angry_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "matt/SFX_matt_Angry_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "matt/SFX_matt_Angry_05.wav",
+                        "exists": false
+                    }
+                ],
+                "happy": [
+                    {
+                        "level": 1,
+                        "file": "matt/SFX_matt_Happy_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "matt/SFX_matt_Happy_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "matt/SFX_matt_Happy_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "matt/SFX_matt_Happy_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "matt/SFX_matt_Happy_05.wav",
+                        "exists": false
+                    }
+                ],
+                "hurt": [
+                    {
+                        "level": 1,
+                        "file": "matt/SFX_matt_Hurt_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "matt/SFX_matt_Hurt_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "matt/SFX_matt_Hurt_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "matt/SFX_matt_Hurt_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "matt/SFX_matt_Hurt_05.wav",
+                        "exists": false
+                    }
+                ],
+                "insult": [
+                    {
+                        "level": 1,
+                        "file": "matt/SFX_matt_Insult_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "matt/SFX_matt_Insult_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "matt/SFX_matt_Insult_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "matt/SFX_matt_Insult_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "matt/SFX_matt_Insult_05.wav",
+                        "exists": false
+                    }
+                ],
+                "celebrate": [
+                    {
+                        "level": 1,
+                        "file": "matt/SFX_matt_Celebrate_01.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 2,
+                        "file": "matt/SFX_matt_Celebrate_02.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 3,
+                        "file": "matt/SFX_matt_Celebrate_03.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 4,
+                        "file": "matt/SFX_matt_Celebrate_04.wav",
+                        "exists": false
+                    },
+                    {
+                        "level": 5,
+                        "file": "matt/SFX_matt_Celebrate_05.wav",
+                        "exists": false
+                    }
+                ]
+            }
+        }
+    ]
+}

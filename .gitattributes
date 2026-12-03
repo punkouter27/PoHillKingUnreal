@@ -10,3 +10,7 @@
 # Brains travel byte for byte: the sidecar records the sha256 of the .onnx AND of the training card (UNITE R10/R14),
 # so no line-ending conversion may ever touch anything under data/models.
 data/models/** -text
+# Frozen Unity PoHillKing snapshot (reference/PoHillKing/README.md): binaries via LFS
+reference/**/*.glb filter=lfs diff=lfs merge=lfs -text
+reference/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+reference/**/*.png filter=lfs diff=lfs merge=lfs -text

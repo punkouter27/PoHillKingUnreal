@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tournament-grid · before / after</title>
+<style>
+  body { margin: 0; background: #0b0f17; color: #e6e9f2; font: 14px/1.5 Inter, system-ui, sans-serif; }
+  main { max-width: 1200px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 20px; } h2 { font-size: 15px; margin: 24px 0 6px; } .note, .meta { color: #9aa3b5; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } figure { margin: 0; }
+  figcaption { color: #9aa3b5; font-size: 12px; } img { max-width: 100%; border: 1px solid #232b3d; }
+  @media (max-width: 700px) { .pair { grid-template-columns: 1fr; } }
+</style></head><body><main>
+<h1>tournament-grid</h1>
+<p class="meta">Before: release webgl-261124-0855-deee466. After: local build Builds\WebGL at ff1121e5. Captured locally
+2026-12-01 15:39 UTC at 1366x768 and 390x844 by scripts/screenshots.py.
+All pairs in one image: <a style="color:#e6e9f2" href="side-by-side.png">side-by-side.png</a>.</p>
+<section><h2>game · 1366px</h2><p class=note>Tournament card: Single / Double elimination switch, Seed by Elo, Start</p><div class="pair"><figure><figcaption>Before</figcaption><img src="before-game-1366.png" alt="before: game at 1366px"></figure><figure><figcaption>After</figcaption><img src="after-game-1366.png" alt="after: game at 1366px"></figure></div></section><section><h2>diag · 1366px</h2><p class=note>No change expected (version stamp only)</p><div class="pair"><figure><figcaption>Before</figcaption><img src="before-diag-1366.png" alt="before: diag at 1366px"></figure><figure><figcaption>After</figcaption><img src="after-diag-1366.png" alt="after: diag at 1366px"></figure></div></section><section><h2>game · 390px</h2><p class=note>Tournament card: Single / Double elimination switch, Seed by Elo, Start</p><div class="pair"><figure><figcaption>Before</figcaption><img src="before-game-390.png" alt="before: game at 390px"></figure><figure><figcaption>After</figcaption><img src="after-game-390.png" alt="after: game at 390px"></figure></div></section><section><h2>diag · 390px</h2><p class=note>No change expected (version stamp only)</p><div class="pair"><figure><figcaption>Before</figcaption><img src="before-diag-390.png" alt="before: diag at 390px"></figure><figure><figcaption>After</figcaption><img src="after-diag-390.png" alt="after: diag at 390px"></figure></div></section>
+<section><h2>agents tab · editor Game view 1080x1920 (after only)</h2><p class=note>The Agents tab is not reachable by URL, so scripts/screenshots.py cannot capture it; this is the editor's Game view in play mode after the change, at half size. New: a 4 x 4 grid of 16 slots, one card per roster agent (Kim, Trump, Grandpa), EMPTY placeholders for the rest. Before, the tab listed the three agents in two wide columns.</p><div class="pair"><figure><figcaption>After</figcaption><img src="after-agents-editor-1080.png" alt="after: agents tab, 4 x 4 grid"></figure></div></section>
+</main></body></html>
