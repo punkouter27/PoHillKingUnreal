@@ -59,9 +59,12 @@ FHillLock FHillLock::Load(const FString& LockPath)
 	{
 		const TSharedPtr<FJsonObject> E = V->AsObject();
 		if (!E.IsValid() || Str(*E, TEXT("id")) != HillContract::Creature) continue;
-		L.Interface = Str(*E, TEXT("interface_sha256"));
-		L.Morphology = Str(*E, TEXT("morphology_sha256"));
-		L.Physics = Str(*E, TEXT("physics_sha256"));
+		if (L.ContractMajor == 0) E->TryGetNumberField(TEXT("contract_version"), L.ContractMajor);
+		const TSharedPtr<FJsonObject>* H = nullptr;
+		const FJsonObject& Hashes = (E->TryGetObjectField(TEXT("hashes"), H) && H && (*H).IsValid()) ? **H : *E;
+		L.Interface = Str(Hashes, TEXT("interface_sha256"));
+		L.Morphology = Str(Hashes, TEXT("morphology_sha256"));
+		L.Physics = Str(Hashes, TEXT("physics_sha256"));
 		L.MuJoCo = Str(*E, TEXT("mujoco"));
 	}
 	L.bMatchesHeader = L.Interface == HillContract::InterfaceSha256 && L.Morphology == HillContract::MorphologySha256
