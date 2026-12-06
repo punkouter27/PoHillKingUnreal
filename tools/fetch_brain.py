@@ -4,7 +4,7 @@
         <run dir or policy.onnx> --name r1_walk_hill_dev1
     ... tools/fetch_brain.py --check     # every registered brain: files present, hashes match, sidecar fits the lock
 
-It copies the .onnx, its sidecar, its training card and train_log.csv byte for byte into data/models/<name>/ as
+It copies the .onnx, its sidecar, its training card and train_log.csv byte for byte into unite/brains/<name>/ as
 <name>.onnx / <name>.json / <name>.training.json / train_log.csv. Renaming the files does not change the policy bytes,
 the policy_sha256 or the training_card_sha256 the sidecar records. It then adds a row to agents/registry.json.
 A brain trained in UNITE is FOREIGN here (app "UNITE"), so the game loads it only if it is portable, or with -HillTest.
@@ -27,7 +27,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import contract  # noqa: E402
 
-MODELS = contract.ROOT / "data" / "models"
+MODELS = contract.ROOT / "unite" / "brains"
 REGISTRY = contract.ROOT / "agents" / "registry.json"
 
 
@@ -96,7 +96,7 @@ def fetch(src: Path, name: str) -> int:
     reg["policies"].append(
         {
             "name": name,
-            "path": f"data/models/{name}/{name}.onnx",
+            "path": f"unite/brains/{name}/{name}.onnx",
             "app": sidecar.get("app") or card.get("app") or "UNITE",
             "creature": contract.CREATURE,
             "skill": sidecar.get("skill") or card.get("skill", {}).get("name"),

@@ -101,7 +101,7 @@ ring with yaw facing the centre. `tests/test_world.py` checks that the compiled 
    must pass.
 5. **3D viewer.** `/global/unite/live` on the PoPunkouterSoftware site plays the brain.
 6. **This game.**
-   - `Scripts/fetch_brain.ps1` pulls a brain from the store into `data/models/<name>/`, unchanged, and registers its
+   - `Scripts/fetch_brain.ps1` pulls a brain from the store into `unite/brains/<name>/` (UNITE R52), unchanged, and registers its
      `policy_sha256` in `agents/registry.json`.
    - `HillPolicy::Verify` refuses on any hash mismatch.
    - A non-release card loads only with `-HillTest`, which shows a red **TEST** banner and blocks the Elo write.
@@ -197,7 +197,7 @@ PoHillKingUnreal/
   Scripts/ setup_urlab.ps1 verify_all.ps1 accept_brain.ps1 fetch_brain.ps1 screenshots.ps1
            build_announcer.ps1 import_art.py build_materials.py  blender/build_arena.py
   tools/   contract.py hill_scene.py golden_export.py policy_guard.py fingerprint.py
-  agents/registry.json   data/models/   tests/   docs/ PRD.md SPEC.md ROADMAP.md   tasks/ plan.md todo.md
+  agents/registry.json   unite/brains/   tests/   docs/ PRD.md SPEC.md ROADMAP.md   tasks/ plan.md todo.md
   SCREENSHOTS/
 ```
 

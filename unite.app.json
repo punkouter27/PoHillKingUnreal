@@ -1,7 +1,7 @@
 {
   "repo": "PoHillKingUnreal",
-  "brains_dir": "data/models",
-  "no_index": "PoHillKingUnreal loads data/models/ by path",
+  "brains_dir": "unite/brains",
+  "no_index": "PoHillKingUnreal loads unite/brains/ by path",
   "runtime_lang": "cpp",
   "out_dir": "Source/PoHillKingUnreal/Unite"
 }
