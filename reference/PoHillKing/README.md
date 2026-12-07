@@ -25,6 +25,6 @@ the `Hill` prefix, following the no-shared-code rule.
 | `art/export/Mountain.glb` | The exported mountain map | S4 art |
 | `art/characters/` | `Kim.glb`, `Trump.glb`, `Grandpa.glb`, `Matt.glb`, `brawler.glb` | later (PRD P2, human characters through UNITE) |
 | `screenshots/` | Unity renders: `map-261019` (overview, menu orbit), `gfx-261019`, `review-261201`, `archive/mountain_*`, intro crane, tournament grid | S4/S6 side-by-side "better than Unity" comparison (PRD D1) |
-| `docs/`, `AGENTS.md`, `UNITY-README.md` | The Unity app's own docs, logs and reports | background only |
+| `docs/`, `ARCHIVE_NOTES.md`, `UNITY-README.md` | The Unity app's own docs, logs and reports | background only |
 
 Binaries (`.glb`, `.fbx`, `.png`) under `reference/` are stored with Git LFS (see `/.gitattributes`).

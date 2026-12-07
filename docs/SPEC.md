@@ -190,7 +190,7 @@ automation tests and the self-test.
 
 ```
 PoHillKingUnreal/
-  PoHillKingUnreal.uproject  AGENTS.md  CLAUDE.md  README.md  .gitignore  .gitattributes
+  PoHillKingUnreal.uproject  AGENTS.md  README.md  .gitignore  .gitattributes
   contracts.lock.json  world.json  pyproject.toml
   Config/  Content/  Plugins/urlab_hill.patch
   Source/PoHillKingUnreal/…  Source/PoHillKingUnrealEditor/…
