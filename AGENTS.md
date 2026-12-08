@@ -14,8 +14,7 @@ never built or imported).
   loads finished UNITE brains from `unite/brains/` (`tools/fetch_brain.py`) and enforces `agents/registry.json` +
   `HillPolicy` hash/portability gates.
 - **`master` only.** Do not commit, push, run >15 min training, or use cloud resources unless explicitly asked.
-- **No shared code between repos.** Read UNITE data at `../PoPunkouterSoftware/docs/unite` (never copy or import; shell
-  out to tools only). Pin `contracts.lock.json` only via `tools/contract.py --pin`.
+- **No shared code between repos.** Deployed UNITE models and brains are physically copied into this repo (`unite/models/<id>/`, `unite/brains/<brain>/`, by PoPunkouterSoftware Step 6 only) and run from those copies, never from `../PoPunkouterSoftware` (UNITE R26/R27, owner 2026-12-08); never hand-edit the copies or import UNITE code. Dev tooling may shell out to UNITE tools. Pin `contracts.lock.json` only via `tools/contract.py --pin`.
 - **UNITE v3 contract:** 131 obs → 28 actions, role-ordered, derived from `tools/contract.py` / `HillContract.gen.h`,
   no graph normalisation, no Chaos on robots.
 - **Physical robot:** this app never commands or deploys to the physical R1 (use `PoRobotTrain` deploy gate).
